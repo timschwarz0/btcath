@@ -1,522 +1,522 @@
 {
   "NIO": {
-    "drawdown_percent": 61.82,
+    "drawdown_percent": 61.55,
     "days_since_ath": 435
   },
   "HTG": {
-    "drawdown_percent": 61.9,
+    "drawdown_percent": 61.64,
     "days_since_ath": 435
   },
   "THB": {
-    "drawdown_percent": 60.11,
+    "drawdown_percent": 59.83,
     "days_since_ath": 435
   },
   "LAK": {
-    "drawdown_percent": 60.7,
+    "drawdown_percent": 60.42,
     "days_since_ath": 435
   },
   "CRC": {
-    "drawdown_percent": 66.39,
+    "drawdown_percent": 66.16,
     "days_since_ath": 435
   },
   "BYN": {
-    "drawdown_percent": 65.37,
+    "drawdown_percent": 65.13,
     "days_since_ath": 434
   },
   "CAD": {
-    "drawdown_percent": 60.8,
+    "drawdown_percent": 60.53,
     "days_since_ath": 435
   },
   "ILS": {
-    "drawdown_percent": 62.19,
+    "drawdown_percent": 61.93,
     "days_since_ath": 490
   },
   "KHR": {
-    "drawdown_percent": 61.34,
+    "drawdown_percent": 61.07,
     "days_since_ath": 435
   },
   "HNL": {
-    "drawdown_percent": 60.93,
+    "drawdown_percent": 60.66,
     "days_since_ath": 435
   },
   "CVE": {
-    "drawdown_percent": 58.6,
+    "drawdown_percent": 58.31,
     "days_since_ath": 435
   },
   "PGK": {
-    "drawdown_percent": 59.06,
+    "drawdown_percent": 58.77,
     "days_since_ath": 435
   },
   "GNF": {
-    "drawdown_percent": 61.16,
+    "drawdown_percent": 60.89,
     "days_since_ath": 435
   },
   "GMD": {
-    "drawdown_percent": 61.21,
+    "drawdown_percent": 60.94,
     "days_since_ath": 435
   },
   "RUB": {
-    "drawdown_percent": 65.31,
+    "drawdown_percent": 65.07,
     "days_since_ath": 726
   },
   "JOD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "BRL": {
-    "drawdown_percent": 59.83,
-    "days_since_ath": 518
-  },
-  "MYR": {
-    "drawdown_percent": 62.26,
-    "days_since_ath": 435
-  },
-  "PYG": {
-    "drawdown_percent": 68.67,
-    "days_since_ath": 518
-  },
-  "KES": {
-    "drawdown_percent": 61.65,
-    "days_since_ath": 435
-  },
-  "LKR": {
-    "drawdown_percent": 58.09,
-    "days_since_ath": 435
-  },
-  "BIF": {
-    "drawdown_percent": 61.25,
-    "days_since_ath": 435
-  },
-  "CZK": {
-    "drawdown_percent": 59.77,
-    "days_since_ath": 692
-  },
-  "KZT": {
-    "drawdown_percent": 67.27,
-    "days_since_ath": 435
-  },
-  "AED": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "AWG": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "ARS": {
-    "drawdown_percent": 56.5,
-    "days_since_ath": 435
-  },
-  "TND": {
-    "drawdown_percent": 59.35,
-    "days_since_ath": 435
-  },
-  "EUR": {
-    "drawdown_percent": 58.6,
-    "days_since_ath": 435
-  },
-  "ISK": {
-    "drawdown_percent": 60.96,
-    "days_since_ath": 692
-  },
-  "YER": {
-    "drawdown_percent": 62.34,
-    "days_since_ath": 435
-  },
-  "SZL": {
-    "drawdown_percent": 62.1,
-    "days_since_ath": 518
-  },
-  "TRY": {
-    "drawdown_percent": 53.25,
-    "days_since_ath": 435
-  },
-  "SAR": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "LSL": {
-    "drawdown_percent": 62.1,
-    "days_since_ath": 518
-  },
-  "JPY": {
-    "drawdown_percent": 58.82,
-    "days_since_ath": 431
-  },
-  "LRD": {
-    "drawdown_percent": 68.24,
-    "days_since_ath": 490
-  },
-  "SEK": {
-    "drawdown_percent": 59.32,
-    "days_since_ath": 692
-  },
-  "FJD": {
-    "drawdown_percent": 60.91,
-    "days_since_ath": 435
-  },
-  "KMF": {
-    "drawdown_percent": 58.6,
-    "days_since_ath": 435
-  },
-  "KYD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "RSD": {
-    "drawdown_percent": 58.47,
-    "days_since_ath": 435
-  },
-  "UYU": {
-    "drawdown_percent": 60.28,
-    "days_since_ath": 435
-  },
-  "HUF": {
-    "drawdown_percent": 63.01,
-    "days_since_ath": 692
-  },
-  "DZD": {
-    "drawdown_percent": 59.19,
-    "days_since_ath": 435
-  },
-  "BHD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "MAD": {
-    "drawdown_percent": 57.42,
-    "days_since_ath": 435
-  },
-  "NPR": {
-    "drawdown_percent": 60.34,
-    "days_since_ath": 435
-  },
-  "DKK": {
-    "drawdown_percent": 58.57,
-    "days_since_ath": 435
-  },
-  "ALL": {
-    "drawdown_percent": 61.79,
-    "days_since_ath": 435
-  },
-  "TTD": {
     "drawdown_percent": 61.69,
     "days_since_ath": 435
   },
+  "BRL": {
+    "drawdown_percent": 59.55,
+    "days_since_ath": 518
+  },
+  "MYR": {
+    "drawdown_percent": 62.0,
+    "days_since_ath": 435
+  },
+  "PYG": {
+    "drawdown_percent": 68.45,
+    "days_since_ath": 518
+  },
+  "KES": {
+    "drawdown_percent": 61.38,
+    "days_since_ath": 435
+  },
+  "LKR": {
+    "drawdown_percent": 57.8,
+    "days_since_ath": 435
+  },
+  "BIF": {
+    "drawdown_percent": 60.98,
+    "days_since_ath": 435
+  },
+  "CZK": {
+    "drawdown_percent": 59.49,
+    "days_since_ath": 692
+  },
+  "KZT": {
+    "drawdown_percent": 67.04,
+    "days_since_ath": 435
+  },
+  "AED": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "AWG": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "ARS": {
+    "drawdown_percent": 56.2,
+    "days_since_ath": 435
+  },
+  "TND": {
+    "drawdown_percent": 59.07,
+    "days_since_ath": 435
+  },
+  "EUR": {
+    "drawdown_percent": 58.31,
+    "days_since_ath": 435
+  },
+  "ISK": {
+    "drawdown_percent": 60.68,
+    "days_since_ath": 692
+  },
+  "YER": {
+    "drawdown_percent": 62.08,
+    "days_since_ath": 435
+  },
+  "SZL": {
+    "drawdown_percent": 61.84,
+    "days_since_ath": 518
+  },
+  "TRY": {
+    "drawdown_percent": 52.92,
+    "days_since_ath": 435
+  },
+  "SAR": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "LSL": {
+    "drawdown_percent": 61.84,
+    "days_since_ath": 518
+  },
+  "JPY": {
+    "drawdown_percent": 58.54,
+    "days_since_ath": 431
+  },
+  "LRD": {
+    "drawdown_percent": 68.02,
+    "days_since_ath": 490
+  },
+  "SEK": {
+    "drawdown_percent": 59.04,
+    "days_since_ath": 692
+  },
+  "FJD": {
+    "drawdown_percent": 60.64,
+    "days_since_ath": 435
+  },
+  "KMF": {
+    "drawdown_percent": 58.31,
+    "days_since_ath": 435
+  },
+  "KYD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "RSD": {
+    "drawdown_percent": 58.18,
+    "days_since_ath": 435
+  },
+  "UYU": {
+    "drawdown_percent": 60.01,
+    "days_since_ath": 435
+  },
+  "HUF": {
+    "drawdown_percent": 62.75,
+    "days_since_ath": 692
+  },
+  "DZD": {
+    "drawdown_percent": 58.91,
+    "days_since_ath": 435
+  },
+  "BHD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "MAD": {
+    "drawdown_percent": 57.12,
+    "days_since_ath": 435
+  },
+  "NPR": {
+    "drawdown_percent": 60.07,
+    "days_since_ath": 435
+  },
+  "DKK": {
+    "drawdown_percent": 58.28,
+    "days_since_ath": 435
+  },
+  "ALL": {
+    "drawdown_percent": 61.52,
+    "days_since_ath": 435
+  },
+  "TTD": {
+    "drawdown_percent": 61.42,
+    "days_since_ath": 435
+  },
   "MXN": {
-    "drawdown_percent": 58.96,
+    "drawdown_percent": 58.67,
     "days_since_ath": 435
   },
   "BND": {
-    "drawdown_percent": 61.73,
+    "drawdown_percent": 61.46,
     "days_since_ath": 435
   },
   "SCR": {
-    "drawdown_percent": 62.8,
+    "drawdown_percent": 62.54,
     "days_since_ath": 435
   },
   "XPF": {
-    "drawdown_percent": 58.6,
+    "drawdown_percent": 58.31,
     "days_since_ath": 435
   },
   "KRW": {
-    "drawdown_percent": 64.13,
+    "drawdown_percent": 63.88,
     "days_since_ath": 435
   },
   "AFN": {
-    "drawdown_percent": 62.38,
-    "days_since_ath": 518
-  },
-  "IRR": {
-    "drawdown_percent": 32.33,
-    "days_since_ath": 105
-  },
-  "OMR": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "SOS": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "GBP": {
-    "drawdown_percent": 60.33,
-    "days_since_ath": 435
-  },
-  "CDF": {
-    "drawdown_percent": 69.16,
-    "days_since_ath": 518
-  },
-  "PHP": {
-    "drawdown_percent": 57.95,
-    "days_since_ath": 435
-  },
-  "NGN": {
-    "drawdown_percent": 65.03,
-    "days_since_ath": 487
-  },
-  "NOK": {
-    "drawdown_percent": 62.28,
-    "days_since_ath": 490
-  },
-  "CLP": {
-    "drawdown_percent": 59.06,
-    "days_since_ath": 435
-  },
-  "USD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "BSD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "VES": {
-    "drawdown_percent": 29.37,
-    "days_since_ath": 111
-  },
-  "XAF": {
-    "drawdown_percent": 58.6,
-    "days_since_ath": 435
-  },
-  "LBP": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "CUP": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "DOP": {
-    "drawdown_percent": 62.14,
-    "days_since_ath": 435
-  },
-  "PAB": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "MUR": {
-    "drawdown_percent": 60.82,
-    "days_since_ath": 435
-  },
-  "HKD": {
-    "drawdown_percent": 61.72,
-    "days_since_ath": 435
-  },
-  "LYD": {
-    "drawdown_percent": 54.33,
-    "days_since_ath": 435
-  },
-  "QAR": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "VND": {
-    "drawdown_percent": 62.25,
-    "days_since_ath": 435
-  },
-  "DJF": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "SDG": {
-    "drawdown_percent": 66.7,
-    "days_since_ath": 487
-  },
-  "MWK": {
-    "drawdown_percent": 62.16,
-    "days_since_ath": 435
-  },
-  "TWD": {
-    "drawdown_percent": 58.64,
-    "days_since_ath": 435
-  },
-  "MOP": {
-    "drawdown_percent": 61.72,
-    "days_since_ath": 435
-  },
-  "NZD": {
-    "drawdown_percent": 58.8,
-    "days_since_ath": 435
-  },
-  "NAD": {
-    "drawdown_percent": 62.1,
-    "days_since_ath": 518
-  },
-  "PEN": {
-    "drawdown_percent": 61.95,
-    "days_since_ath": 518
-  },
-  "ETB": {
-    "drawdown_percent": 57.32,
-    "days_since_ath": 434
-  },
-  "BBD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "BOB": {
-    "drawdown_percent": 38.15,
-    "days_since_ath": 111
-  },
-  "PKR": {
-    "drawdown_percent": 62.78,
-    "days_since_ath": 435
-  },
-  "KWD": {
-    "drawdown_percent": 61.2,
-    "days_since_ath": 435
-  },
-  "EGP": {
-    "drawdown_percent": 57.48,
-    "days_since_ath": 518
-  },
-  "JMD": {
-    "drawdown_percent": 62.24,
-    "days_since_ath": 435
-  },
-  "XOF": {
-    "drawdown_percent": 58.6,
-    "days_since_ath": 435
-  },
-  "BGN": {
-    "drawdown_percent": 58.6,
-    "days_since_ath": 435
-  },
-  "CNY": {
-    "drawdown_percent": 64.31,
-    "days_since_ath": 435
-  },
-  "COP": {
-    "drawdown_percent": 66.24,
-    "days_since_ath": 490
-  },
-  "IDR": {
-    "drawdown_percent": 57.74,
-    "days_since_ath": 435
-  },
-  "MGA": {
-    "drawdown_percent": 60.54,
-    "days_since_ath": 435
-  },
-  "XCD": {
-    "drawdown_percent": 61.96,
-    "days_since_ath": 435
-  },
-  "MMK": {
-    "drawdown_percent": 71.6,
-    "days_since_ath": 692
-  },
-  "TMT": {
-    "drawdown_percent": 61.86,
-    "days_since_ath": 435
-  },
-  "RWF": {
-    "drawdown_percent": 61.27,
-    "days_since_ath": 435
-  },
-  "GYD": {
-    "drawdown_percent": 61.9,
-    "days_since_ath": 435
-  },
-  "BWP": {
-    "drawdown_percent": 61.27,
-    "days_since_ath": 435
-  },
-  "BDT": {
-    "drawdown_percent": 60.96,
-    "days_since_ath": 435
-  },
-  "TZS": {
-    "drawdown_percent": 60.02,
-    "days_since_ath": 518
-  },
-  "ZAR": {
     "drawdown_percent": 62.12,
     "days_since_ath": 518
   },
+  "IRR": {
+    "drawdown_percent": 31.86,
+    "days_since_ath": 105
+  },
+  "OMR": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "SOS": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "GBP": {
+    "drawdown_percent": 60.05,
+    "days_since_ath": 435
+  },
+  "CDF": {
+    "drawdown_percent": 68.94,
+    "days_since_ath": 518
+  },
+  "PHP": {
+    "drawdown_percent": 57.66,
+    "days_since_ath": 435
+  },
+  "NGN": {
+    "drawdown_percent": 64.79,
+    "days_since_ath": 487
+  },
+  "NOK": {
+    "drawdown_percent": 62.02,
+    "days_since_ath": 490
+  },
+  "CLP": {
+    "drawdown_percent": 58.78,
+    "days_since_ath": 435
+  },
+  "USD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "BSD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "VES": {
+    "drawdown_percent": 28.88,
+    "days_since_ath": 111
+  },
+  "XAF": {
+    "drawdown_percent": 58.31,
+    "days_since_ath": 435
+  },
+  "LBP": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "CUP": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "DOP": {
+    "drawdown_percent": 61.87,
+    "days_since_ath": 435
+  },
+  "PAB": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "MUR": {
+    "drawdown_percent": 60.55,
+    "days_since_ath": 435
+  },
+  "HKD": {
+    "drawdown_percent": 61.45,
+    "days_since_ath": 435
+  },
+  "LYD": {
+    "drawdown_percent": 54.02,
+    "days_since_ath": 435
+  },
+  "QAR": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "VND": {
+    "drawdown_percent": 61.99,
+    "days_since_ath": 435
+  },
+  "DJF": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "SDG": {
+    "drawdown_percent": 66.46,
+    "days_since_ath": 487
+  },
+  "MWK": {
+    "drawdown_percent": 61.89,
+    "days_since_ath": 435
+  },
+  "TWD": {
+    "drawdown_percent": 58.36,
+    "days_since_ath": 435
+  },
+  "MOP": {
+    "drawdown_percent": 61.45,
+    "days_since_ath": 435
+  },
+  "NZD": {
+    "drawdown_percent": 58.52,
+    "days_since_ath": 435
+  },
+  "NAD": {
+    "drawdown_percent": 61.84,
+    "days_since_ath": 518
+  },
+  "PEN": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 518
+  },
+  "ETB": {
+    "drawdown_percent": 57.02,
+    "days_since_ath": 434
+  },
+  "BBD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "BOB": {
+    "drawdown_percent": 37.72,
+    "days_since_ath": 111
+  },
+  "PKR": {
+    "drawdown_percent": 62.52,
+    "days_since_ath": 435
+  },
+  "KWD": {
+    "drawdown_percent": 60.93,
+    "days_since_ath": 435
+  },
+  "EGP": {
+    "drawdown_percent": 57.19,
+    "days_since_ath": 518
+  },
+  "JMD": {
+    "drawdown_percent": 61.98,
+    "days_since_ath": 435
+  },
+  "XOF": {
+    "drawdown_percent": 58.31,
+    "days_since_ath": 435
+  },
+  "BGN": {
+    "drawdown_percent": 58.31,
+    "days_since_ath": 435
+  },
+  "CNY": {
+    "drawdown_percent": 64.06,
+    "days_since_ath": 435
+  },
+  "COP": {
+    "drawdown_percent": 66.0,
+    "days_since_ath": 490
+  },
+  "IDR": {
+    "drawdown_percent": 57.45,
+    "days_since_ath": 435
+  },
+  "MGA": {
+    "drawdown_percent": 60.26,
+    "days_since_ath": 435
+  },
+  "XCD": {
+    "drawdown_percent": 61.69,
+    "days_since_ath": 435
+  },
+  "MMK": {
+    "drawdown_percent": 71.4,
+    "days_since_ath": 692
+  },
+  "TMT": {
+    "drawdown_percent": 61.59,
+    "days_since_ath": 435
+  },
+  "RWF": {
+    "drawdown_percent": 61.0,
+    "days_since_ath": 435
+  },
+  "GYD": {
+    "drawdown_percent": 61.64,
+    "days_since_ath": 435
+  },
+  "BWP": {
+    "drawdown_percent": 61.0,
+    "days_since_ath": 435
+  },
+  "BDT": {
+    "drawdown_percent": 60.69,
+    "days_since_ath": 435
+  },
+  "TZS": {
+    "drawdown_percent": 59.74,
+    "days_since_ath": 518
+  },
+  "ZAR": {
+    "drawdown_percent": 61.86,
+    "days_since_ath": 518
+  },
   "MKD": {
-    "drawdown_percent": 58.62,
+    "drawdown_percent": 58.33,
     "days_since_ath": 435
   },
   "AUD": {
-    "drawdown_percent": 61.49,
+    "drawdown_percent": 61.22,
     "days_since_ath": 435
   },
   "RON": {
-    "drawdown_percent": 56.64,
+    "drawdown_percent": 56.34,
     "days_since_ath": 435
   },
   "PLN": {
-    "drawdown_percent": 56.54,
+    "drawdown_percent": 56.24,
     "days_since_ath": 435
   },
   "BZD": {
-    "drawdown_percent": 61.96,
+    "drawdown_percent": 61.69,
     "days_since_ath": 435
   },
   "MVR": {
-    "drawdown_percent": 61.94,
+    "drawdown_percent": 61.67,
     "days_since_ath": 435
   },
   "UGX": {
-    "drawdown_percent": 54.07,
+    "drawdown_percent": 53.75,
     "days_since_ath": 518
   },
   "IQD": {
-    "drawdown_percent": 55.86,
+    "drawdown_percent": 55.55,
     "days_since_ath": 435
   },
   "UZS": {
-    "drawdown_percent": 62.24,
+    "drawdown_percent": 61.98,
     "days_since_ath": 518
   },
   "BMD": {
-    "drawdown_percent": 61.96,
+    "drawdown_percent": 61.69,
     "days_since_ath": 435
   },
   "ANG": {
-    "drawdown_percent": 61.96,
+    "drawdown_percent": 61.69,
     "days_since_ath": 435
   },
   "UAH": {
-    "drawdown_percent": 58.14,
+    "drawdown_percent": 57.85,
     "days_since_ath": 435
   },
   "ZMW": {
-    "drawdown_percent": 65.67,
+    "drawdown_percent": 65.43,
     "days_since_ath": 692
   },
   "INR": {
-    "drawdown_percent": 60.34,
+    "drawdown_percent": 60.07,
     "days_since_ath": 435
   },
   "SGD": {
-    "drawdown_percent": 61.73,
+    "drawdown_percent": 61.47,
     "days_since_ath": 435
   },
   "CHF": {
-    "drawdown_percent": 58.94,
+    "drawdown_percent": 58.66,
     "days_since_ath": 692
   },
   "MRU": {
-    "drawdown_percent": 61.03,
+    "drawdown_percent": 60.76,
     "days_since_ath": 435
   },
   "MZN": {
-    "drawdown_percent": 61.96,
+    "drawdown_percent": 61.69,
     "days_since_ath": 435
   },
   "GTQ": {
-    "drawdown_percent": 61.92,
+    "drawdown_percent": 61.65,
     "days_since_ath": 435
   },
   "GHS": {
-    "drawdown_percent": 65.58,
+    "drawdown_percent": 65.34,
     "days_since_ath": 692
   },
   "MDL": {
-    "drawdown_percent": 57.77,
+    "drawdown_percent": 57.48,
     "days_since_ath": 435
   }
 }
